@@ -1,5 +1,6 @@
 The SmartGW setup offers 9 options for an upstream DNS Provider during the initial setup. 
 ```
+NordVPN
 Google
 OpenDNS
 Level3
